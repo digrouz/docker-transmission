@@ -18,7 +18,7 @@ BASEDIR=/config
 
 # Sends the notification to the gotify server and save the response content into gotify-notification.log
 curl -S -X POST \
-  -H "Authorization: Token ${GOTIFY_TOKEN}" \
+  -H "Authorization: Bearer ${GOTIFY_TOKEN}" \
   -d "title=${TITLE}" \
   -d "message=${MESSAGE}" \
   -d "priority=0" \

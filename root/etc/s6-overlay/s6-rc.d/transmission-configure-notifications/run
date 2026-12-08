@@ -4,7 +4,7 @@ NOTIFICATION_ENABLED=$(jq -r '.["script-torrent-done-enabled"]' /config/settings
 NOTIFICATION_SCRIPT=$(jq -r '.["script-torrent-done-filename"]' /config/settings.json)
 NOTIFICATION_TYPE=${DOCKNOTIFTYPE}
 
-if [ "${NOTIFICATION_TYPE}" == "mail" -o "${NOTIFICATION_TYPE}" == "telegram" ]; then
+if [ "${NOTIFICATION_TYPE}" == "mail" -o "${NOTIFICATION_TYPE}" == "telegram" -o "${NOTIFICATION_TYPE}" == "gotify" ]; then
   if [ "${NOTIFICATION_SCRIPT}" != "/usr/local/bin/transmission-${NOTIFICATION_TYPE}-notification.sh" ]; then
     echo "Setting notification script to /usr/local/bin/transmission-${NOTIFICATION_TYPE}-notification.sh"
     jq '."script-torrent-done-filename" = "/usr/local/bin/transmission-'${NOTIFICATION_TYPE}'-notification.sh"' /config/settings.json | sponge /config/settings.json
@@ -19,6 +19,18 @@ if [ "${NOTIFICATION_TYPE}" == "mail" -o "${NOTIFICATION_TYPE}" == "telegram" ];
       fi
     else
       echo "Telegram bot token missing."
+    fi
+  fi
+  if [ "${NOTIFICATION_TYPE}" == "gotify" ]; then
+    if [ ${DOCKGOTIFYURL} ]; then
+      sed -i "s|^GOTIFY_URL=.*|GOTIFY_URL=\"${DOCKGOTIFYURL}\"|i" /usr/local/bin/transmission-${NOTIFICATION_TYPE}-notification.sh
+      if [ ${DOCKGOTIFYTOKEN} ]; then
+        sed -i "s|^GOTIFY_TOKEN=.*|GOTIFY_TOKEN=\"${DOCKGOTIFYTOKEN}\"|i" /usr/local/bin/transmission-${NOTIFICATION_TYPE}-notification.sh
+      else
+        echo "Gotify token missing."
+      fi
+    else
+      echo "Gotify url missing."
     fi
   fi
   if [ "${NOTIFICATION_ENABLED}" == false ]; then

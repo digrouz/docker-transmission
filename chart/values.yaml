@@ -35,7 +35,7 @@ service:
   ##
   tz: Europe/Brussels
   ## @param service.notiftype Notification type
-  ## Example: mail, telegram
+  ## Example: mail, telegram, gotify
   ##
   notiftype: "mail"
   ## @param service.umask Umask for created files and directories
@@ -199,6 +199,16 @@ telegram:
   ## @param telegram.botToken Telegram Bot Token
   ##
   botToken: ""
+## @section Gotify Configuration
+##
+gotify:
+  ## @param gotify.url Gotify server url
+  ## Example: https://gotify.domain.com
+  ##
+  url: ""
+  ## @param gotify.token Gotify application token
+  ##
+  token: ""
 ## @section Ingress Configuration
 ##
 ingress:

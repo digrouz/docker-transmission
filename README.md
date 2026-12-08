@@ -39,7 +39,7 @@ Transmission is a cross-platform BitTorrent client that is:
       -e GID=<GID default:12345> \
       -e AUTOUPGRADE=<0|1 default:0> \
       -e TZ=<timezone default:Europe/Brussels> \
-      -e DOCKNOTIFTYPE=<notification type. telegram|mail> \
+      -e DOCKNOTIFTYPE=<notification type. telegram|mail|gotify> \
       -e DOCKMAIL=<mail address> \
       -e DOCKRELAY=<smtp relay> \
       -e DOCKUMASK=<transmission umask default:002> \
@@ -48,6 +48,8 @@ Transmission is a cross-platform BitTorrent client that is:
       -e DOCKMAILDOMAIN=<originating mail domain> \
       -e DOCKTELEGRAMBOTTOKEN=<Telegram bot token> \
       -e DOCKTELEGRAMCHATID=<Telegram chat id> \
+      -e DOCKGOTIFYURL=<Gotify server url> \
+      -e DOCKGOTIFYTOKEN=<Gotify application token> \
       -e DOCKRPCENABLED=<transmission rpc enabled:true> \
       -e DOCKRPCPORT=<transmission rpc port:9092> \
       -e DOCKRPCBINDADDRESS=<transmission rpc bind address:0.0.0.0> \
@@ -116,7 +118,7 @@ This variable is not mandatory and specifies the address where the mail appears 
 
 ### `DOCKNOTIFTYPE`
 
-This variable is not mandatory and specifies which type of notifications with be sent by Transmission when a torrent is completed. Valid values are `mail` or `telegram`.
+This variable is not mandatory and specifies which type of notifications with be sent by Transmission when a torrent is completed. Valid values are `mail`, `telegram` or `gotify`.
 
 ### `DOCKUMASK`
 
@@ -265,6 +267,14 @@ This variable is not mandatory and specifices what Telegram Bot Token will be us
 ### `DOCKTELEGRAMCHATID`
 
 This variable is not mandatory and specifices what Telegram Chat ID will be used to send notifications when a torrent is completed.
+
+### `DOCKGOTIFYURL`
+
+This variable is not mandatory and specifices the Gotify server url that will be used to send notifications when a torrent is completed.
+
+### `DOCKGOTIFYTOKEN`
+
+This variable is not mandatory and specifices what Gotify application token will be used to send notifications when a torrent is completed.
 
 ## Notes
 

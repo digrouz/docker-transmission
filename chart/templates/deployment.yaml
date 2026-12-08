@@ -56,6 +56,10 @@ spec:
               value: '{{ .Values.telegram.chatId }}'
             - name: DOCKTELEGRAMBOTTOKEN
               value: '{{ .Values.telegram.botToken }}'
+            - name: DOCKGOTIFYURL
+              value: '{{ .Values.gotify.url }}'
+            - name: DOCKGOTIFYTOKEN
+              value: '{{ .Values.gotify.token }}'
             - name: DOCKUMASK
               value: '{{ .Values.service.umask | default "002" }}'
             - name: DOCKBLOCKLISTENABLED

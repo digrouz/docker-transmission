@@ -230,7 +230,7 @@ ingress:
     ## @param ingress.webui.annotations Annotations for transmission webui ingress
     ##
     annotations:
-      traefik.ingress.kubernetes.io/router.middlewares: [] 
+      traefik.ingress.kubernetes.io/router.middlewares: "" 
       cert-manager.io/cluster-issuer: letsencrypt-prod
   ## @param Ingress configuration for transmission DHT UDP ingress
   ##

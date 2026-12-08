@@ -54,12 +54,28 @@ spec:
               value: '{{ .Values.smtp.domain }}'
             - name: DOCKTELEGRAMCHATID
               value: '{{ .Values.telegram.chatId }}'
+{{- if .Values.telegram.botToken }}
             - name: DOCKTELEGRAMBOTTOKEN
-              value: '{{ .Values.telegram.botToken }}'
+              valueFrom:
+                secretKeyRef:
+                  name: {{ .Release.Name }}-notification-secret
+                  key: telegram-bot-token
+{{- else }}
+            - name: DOCKTELEGRAMBOTTOKEN
+              value: ''
+{{- end }}
             - name: DOCKGOTIFYURL
               value: '{{ .Values.gotify.url }}'
+{{- if .Values.gotify.token }}
             - name: DOCKGOTIFYTOKEN
-              value: '{{ .Values.gotify.token }}'
+              valueFrom:
+                secretKeyRef:
+                  name: {{ .Release.Name }}-notification-secret
+                  key: gotify-token
+{{- else }}
+            - name: DOCKGOTIFYTOKEN
+              value: ''
+{{- end }}
             - name: DOCKUMASK
               value: '{{ .Values.service.umask | default "002" }}'
             - name: DOCKBLOCKLISTENABLED

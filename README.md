@@ -2,9 +2,10 @@
 
 [![auto-update](https://github.com/digrouz/docker-transmission/actions/workflows/auto-update.yml/badge.svg)](https://github.com/digrouz/docker-transmission/actions/workflows/auto-update.yml)
 [![dockerhub](https://github.com/digrouz/docker-transmission/actions/workflows/dockerhub.yml/badge.svg)](https://github.com/digrouz/docker-transmission/actions/workflows/dockerhub.yml)
+[![package-list](https://github.com/digrouz/docker-transmission/actions/workflows/package-list.yml/badge.svg)](https://github.com/digrouz/docker-transmission/actions/workflows/package-list.yml)
 ![Docker Pulls](https://img.shields.io/docker/pulls/digrouz/transmission)
 
-Installs Transmission into an Alpine container. It supports mail notifications through `ssmtp`.
+Installs Transmission into an Alpine container. It supports mail notifications through `ssmtp`, `telegram` or `gotify`.
 
 ![transmissionbt](https://upload.wikimedia.org/wikipedia/commons/archive/6/6d/20080126162557%21Transmission_icon.png)
 

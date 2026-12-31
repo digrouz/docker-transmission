@@ -8,7 +8,7 @@ OUTPUT_FILE="packages-x86_64.txt"
 # (base alpine + apk upgrade + s6 overlay + build deps)
 docker build -t "${IMAGE}" -f Dockerfile_alpine .
 
-docker run --rm --entrypoint sh ${IMAGE}" -c "apk list --installed | grep '\[installed\]' |grep -Ev '(base|run)-deps'" > "${OUTPUT_FILE}"
+docker run --rm --entrypoint sh "${IMAGE}" -c "apk list --installed |grep -Ev '(base|run)-deps'" > "${OUTPUT_FILE}"
 
 if [ -z "$(git status --porcelain)" ]; then
   # Working directory clean

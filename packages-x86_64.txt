@@ -1,40 +1,3 @@
-Transmission settings.json not found or empty, copying default settings.
-lpd-enabled already set to false
-umask already set to 2
-Notification type not recognized, disabling notifications.
-anti-brute-force-enabled already set to null
-anti-brute-force-threshold already set to null
-blocklist already set to false
-blocklist URL already set to http://www.example.com/blocklist
-peer-limit-global already set to 200
-peer-limit-per-torrent already set to 50
-ratio-limit already set to 2
-ratio-limit-enabled already set to false
-queue-stalled-minutes already set to 30
-queue-stalled-enabled already set to true
-idle-seeding-limit already set to 30
-idle-seeding-limit-enabled already set to false
-rpc-enabled already set to true
-rpc-authentication-required already set to false
-rpc-bind-address already set to 0.0.0.0
-rpc-username already set to 
-rpc-password already set to {1ddd3f1f6a71d655cde7767242a23a575b44c909n5YuRT.f
-rpc-port already set to 9091
-rpc-whitelist already set to 127.0.0.1
-rpc-whitelist-enabled already set to false
-rpc-host-whitelist already set to 127.0.0.1
-rpc-host-whitelist-enabled already set to false
-speed-limit-down-enabled already set to false
-speed-limit-down already set to 100
-speed-limit-up-enabled already set to false
-speed-limit-up already set to 100
-alt-speed-enabled already set to false
-alt-speed-down already set to 50
-alt-speed-up already set to 50
-alt-speed-time-enabled already set to false
-alt-speed-time-begin already set to 540
-alt-speed-time-end already set to 1020
-alt-speed-time-day already set to 127
 7zip-26.06-r0 x86_64 {7zip} (LGPL-2.0-only) [installed]
 alpine-baselayout-3.8.0-r0 x86_64 {alpine-baselayout} (GPL-2.0-only) [installed]
 alpine-baselayout-data-3.8.0-r0 x86_64 {alpine-baselayout} (GPL-2.0-only) [installed]
@@ -124,4 +87,3 @@ utmps-libs-0.1.3.4-r1 x86_64 {utmps} (ISC) [installed]
 xz-libs-5.8.5-r0 x86_64 {xz} (GPL-2.0-or-later AND 0BSD AND Public-Domain AND LGPL-2.1-or-later) [installed]
 zlib-1.4-r0 x86_64 {zlib} (Zlib) [installed]
 zstd-libs-1.6.0-r1 x86_64 {zstd} (BSD-3-Clause OR GPL-2.0-or-later) [installed]
-Closing transmission session... done.

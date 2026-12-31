@@ -1,11 +1,11 @@
 Transmission settings.json not found or empty, copying default settings.
-Notification type not recognized, disabling notifications.
+lpd-enabled already set to false
 umask already set to 2
-blocklist already set to false
-blocklist URL already set to http://www.example.com/blocklist
+Notification type not recognized, disabling notifications.
 anti-brute-force-enabled already set to null
 anti-brute-force-threshold already set to null
-lpd-enabled already set to false
+blocklist already set to false
+blocklist URL already set to http://www.example.com/blocklist
 peer-limit-global already set to 200
 peer-limit-per-torrent already set to 50
 ratio-limit already set to 2
